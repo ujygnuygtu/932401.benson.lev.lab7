@@ -37,27 +37,27 @@ npm install
 ``` bash
 node server.js
 ```
-4. Перейти по адресу http://localhost:3000/
+4. Перейти по адресу http://localhost:3001/
 
 ## Операции CRUD
 1. Добавить рецепт
 ``` bash
-curl.exe -X POST http://localhost:3000/api/recipes -H "Content-Type: application/json" -d "{\"name\":\"Паста\",\"difficulty\":\"easy\",\"cooking_time_min\":20}"
+curl.exe -X POST http://localhost:3001/api/recipes -H "Content-Type: application/json" -d '{\"name\":\"Паста\",\"difficulty\":\"easy\",\"cooking_time_min\":20}'
 ```
 2. Получить все рецепты
 ``` bash
-curl.exe http://localhost:3000/api/recipes
+curl.exe http://localhost:3001/api/recipes
 ```
 2.1 Получить рецепты только высокой сложности
 ``` bash
-curl.exe "http://localhost:3000/api/recipes?difficulty=hard"
+curl.exe "http://localhost:3001/api/recipes?difficulty=hard"
 ```
 3. Изменить рецепт
 ``` bash
-curl.exe -X PUT http://localhost:3000/api/recipes/1 -H "Content-Type: application/json" -d "{\"name\":\"Пицца\",\"difficulty\":\"medium\",\"cooking_time_min\":40}"
+curl.exe -X PUT http://localhost:3001/api/recipes/1 -H "Content-Type: application/json" -d '{\"name\":\"Пицца\",\"difficulty\":\"medium\",\"cooking_time_min\":40}'
 ```
 4. Удалить рецепт
 ``` bash
-curl.exe -X DELETE http://localhost:3000/api/recipes/1
+curl.exe -X DELETE http://localhost:3001/api/recipes/1
 ```
 
